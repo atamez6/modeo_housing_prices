@@ -1,0 +1,4 @@
+#carpera data
+data/
+#modelo .pkl
+modelo_u8.pkl
